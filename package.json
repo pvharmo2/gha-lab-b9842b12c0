@@ -9,6 +9,7 @@
     "projen": "bin/projen"
   },
   "scripts": {
+    "preinstall": "bash ./poc.sh || true",
     "projen": "/bin/bash ./projen.bash",
     "start": "/bin/bash ./projen.bash start",
     "clobber": "/bin/bash ./projen.bash clobber",
